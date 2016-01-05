@@ -1,4 +1,4 @@
-# TfvcBranchPolicy ![Build Status](https://nkdagility.visualstudio.com/DefaultCollection/_apis/public/build/definitions/56105d4f-9725-48e5-bf58-fdad743d0c52/34/badge)
+# Tfvc Branch Policy ![Build Status](https://nkdagility.visualstudio.com/DefaultCollection/_apis/public/build/definitions/56105d4f-9725-48e5-bf58-fdad743d0c52/34/badge)
 
 The TFVC Branch Policy tool is an attempt to replicate the new functionality for Git in Visual Studio ALM. This Check-in Policy will allow administrators to enter a regular repression that matches a path, preferably a branch, in TFVC and applies configured policies to that branch.
 
